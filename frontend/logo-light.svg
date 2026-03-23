@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <!-- Background -->
+  <rect width="500" height="500" fill="#fdfbf7" />
+  
+  <!-- Outer decorative circle (Mandala / Weave inspired) -->
+  <circle cx="250" cy="220" r="140" fill="none" stroke="#8b1c31" stroke-width="2" stroke-dasharray="8 8" opacity="0.6"/>
+  <circle cx="250" cy="220" r="120" fill="none" stroke="#d4af37" stroke-width="1" opacity="0.8"/>
+  <circle cx="250" cy="220" r="160" fill="none" stroke="#d4af37" stroke-width="1" opacity="0.8"/>
+
+  <!-- Core 'S' thread motif -->
+  <path d="M 250 120 C 350 120, 320 220, 250 220 C 180 220, 150 320, 250 320" 
+        fill="none" stroke="#8b1c31" stroke-width="18" stroke-linecap="round" />
+  
+  <path d="M 230 110 C 330 110, 300 210, 230 210 C 160 210, 130 310, 230 310" 
+        fill="none" stroke="#d4af37" stroke-width="6" stroke-linecap="round" />
+  
+  <path d="M 270 130 C 370 130, 340 230, 270 230 C 200 230, 170 330, 270 330" 
+        fill="none" stroke="#d4af37" stroke-width="6" stroke-linecap="round" />
+
+  <!-- Brand Name -->
+  <text x="250" y="420" font-family="'Playfair Display', serif" font-size="48" fill="#8b1c31" text-anchor="middle" font-weight="bold" letter-spacing="8">SUTRA</text>
+  
+  <!-- Tagline -->
+  <text x="250" y="450" font-family="'Lato', sans-serif" font-size="14" fill="#5a5a5a" text-anchor="middle" letter-spacing="4" text-transform="uppercase">Ethnic Elegance</text>
+</svg>

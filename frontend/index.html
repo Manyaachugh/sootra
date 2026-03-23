@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUTRA-AI | Next-Gen Fashion Intelligence</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Background Effects -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="bg-noise"></div>
+
+    <nav class="navbar glass-panel">
+        <div class="logo">
+            <i data-lucide="sparkles"></i>
+            <span>SUTRA-AI</span>
+        </div>
+        <div class="nav-links">
+            <a href="#" class="active">Generator</a>
+            <a href="#">Gallery</a>
+            <a href="#">My Studio</a>
+        </div>
+        <button class="btn-secondary">Sign In</button>
+    </nav>
+
+    <main class="container">
+        <!-- Header Section -->
+        <header class="hero">
+            <div class="badge">SUTRA Engine v2.0 Active</div>
+            <h1>Design the <span class="text-gradient">Impossible</span></h1>
+            <p>Transform your ideas into stunning, avant-garde fashion concepts with our advanced AI styling engine. Get designs, color contrasting, and trend insights instantly.</p>
+        </header>
+
+        <section class="workspace">
+            <!-- Left: Input Form -->
+            <div class="input-panel glass-panel">
+                <div class="panel-header">
+                    <h2><i data-lucide="wand-2"></i> Creation Prompt</h2>
+                    <button class="btn-icon" title="Clear all"><i data-lucide="rotate-ccw"></i></button>
+                </div>
+                
+                <form id="generator-form">
+                    <div class="form-group">
+                        <label for="garment-desc">Garment Description (What you want)</label>
+                        <textarea id="garment-desc" placeholder="e.g. A flowing asymmetrical silk dress with a structured metallic bodice..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="function">Function / Occasion</label>
+                        <input type="text" id="function" placeholder="e.g. The Met Gala, Summer Evening Party" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="inspo">Inspiration / Mood</label>
+                        <textarea id="inspo" placeholder="e.g. Cyberpunk meets Renaissance, deep ocean bioluminescence" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary" id="generate-btn">
+                        <span>Generate Intelligence</span>
+                        <i data-lucide="arrow-right"></i>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Right: Results Panel -->
+            <div class="results-panel glass-panel" id="results-area">
+                
+                <!-- Initial State -->
+                <div class="empty-state" id="empty-state">
+                    <div class="empty-icon-wrap">
+                        <i data-lucide="image"></i>
+                    </div>
+                    <h3>Waiting for your vision...</h3>
+                    <p>Enter your prompts on the left to ignite the AI engine.</p>
+                </div>
+
+                <!-- Loading State -->
+                <div class="loading-state hidden" id="loading-state">
+                    <div class="loader">
+                        <div class="spinner"></div>
+                        <div class="loading-text">
+                            <span class="step active">Analyzing inspiration & function...</span>
+                            <span class="step">Drafting silhouettes...</span>
+                            <span class="step">Applying advanced color theory...</span>
+                            <span class="step">Rendering final fabrics...</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Generated State -->
+                <div class="generated-view hidden" id="generated-view">
+                    
+                    <div class="generation-layout">
+                        <!-- Main Image -->
+                        <div class="image-wrapper">
+                            <img src="" alt="Generated Fashion Design" id="generated-image">
+                            <div class="image-actions">
+                                <button class="action-btn" title="Download"><i data-lucide="download"></i></button>
+                                <button class="action-btn" title="Save to Studio"><i data-lucide="heart"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- AI Suggestions Side Panel -->
+                        <div class="ai-insights">
+                            <h3><i data-lucide="bot"></i> SUTRA Stylist Insights</h3>
+                            
+                            <div class="insight-card">
+                                <h4>Suggested Enhancements</h4>
+                                <ul id="suggestion-list">
+                                    <!-- Populated by JS -->
+                                </ul>
+                            </div>
+
+                            <div class="insight-card">
+                                <h4>Contrasting Palette</h4>
+                                <p class="small-text">To make the design pop, use these accents:</p>
+                                <div class="color-palette" id="color-palette">
+                                    <!-- Populated by JS -->
+                                </div>
+                            </div>
+
+                            <div class="insight-card">
+                                <h4>Latest Trends Fit</h4>
+                                <p id="trend-text"><!-- Populated by JS --></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
